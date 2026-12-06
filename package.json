@@ -1,0 +1,9 @@
+{
+	"name": "iwj4-cicd",
+	"version": "1.0.0",
+	"main": "dist/index.js",
+	"scripts": {
+		"test": "node --test",
+		"build": "node -e \"const fs=require('fs'); fs.mkdirSync('dist', {recursive:true}); fs.copyFileSync('src/index.js', 'dist/index.js'); fs.copyFileSync('src/math.js', 'dist/math.js'); console.log('Build OK in dist/');\""
+	}
+}
